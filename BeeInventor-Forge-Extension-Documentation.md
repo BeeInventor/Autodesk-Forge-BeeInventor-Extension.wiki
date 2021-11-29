@@ -107,8 +107,7 @@ Make sure the up direction on the building is on the z-axis.
 # Guidance for Tools
 <table style="padding:10px">
         <tr>
-            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image6.png" alt="1"
-                    width=420px height=320px></td>
+            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image6.png" alt="1" height=250px></td>
             <td>
                 <strong>Object Info.</strong>
                 <br />
@@ -174,6 +173,18 @@ Make sure the up direction on the building is on the z-axis.
             </td>
         </tr>
 </table>
+
+
+<br/>
+
+
+### Contact or Questions : 
+
+Email : hello@beeinventor
+
+### Website :
+
+https://www.beeinventor.com/en/
 
 <br/>
 <br/>
