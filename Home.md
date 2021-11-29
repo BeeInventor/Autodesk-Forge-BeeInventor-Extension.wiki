@@ -98,11 +98,11 @@ When the viewer is ready, now open the index.html file. There are several things
    );
 ```
 
-# Notes : 
+## Notes : 
 Make sure the up direction on the building is on the z-axis.
-
-<img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image2.png" alt="1" width=500px/>
-
+<p align="center">
+<img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image14.png" alt="1" height=300px/>
+</p>
 
 # Guidance for Tools
 <table style="padding:10px">
@@ -120,7 +120,7 @@ Make sure the up direction on the building is on the z-axis.
             </td>
         </tr>
        <tr>
-            <td><img src="https://lib.cdn.dasiot.site/forge/assets/images/png/img_dasloop_pin_online.png" alt="1"
+            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image13.png" alt="1"
                     width=420px height=320px></td>
             <td>
                 <strong>Info Card.</strong>
@@ -129,7 +129,7 @@ Make sure the up direction on the building is on the z-axis.
             </td>
         </tr>
        <tr>
-            <td><img src="https://lib.cdn.dasiot.site/forge/assets/images/png/img_dasloop_pin_online.png" alt="1"
+            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image10.png" alt="1"
                     width=420px height=320px></td>
             <td>
                 <strong>Transform Control.</strong>
@@ -138,7 +138,7 @@ Make sure the up direction on the building is on the z-axis.
             </td>
         </tr>
        <tr>
-            <td><img src="https://lib.cdn.dasiot.site/forge/assets/images/png/img_dasloop_pin_online.png" alt="1"
+            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image1.png" alt="1"
                     width=420px height=320px></td>
             <td>
                 <strong>Dark Mode.</strong>
@@ -156,7 +156,7 @@ Make sure the up direction on the building is on the z-axis.
             </td>
         </tr>
        <tr>
-            <td><img src="https://lib.cdn.dasiot.site/forge/assets/images/png/img_dasloop_pin_online.png" alt="1"
+            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image11.png" alt="1"
                     width=420px height=320px></td>
             <td>
                 <strong>Building Setup.</strong>
@@ -175,3 +175,8 @@ Make sure the up direction on the building is on the z-axis.
         </tr>
 </table>
 
+<br/>
+<br/>
+<p align="right">
+<img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image12.png" alt="1" height=30px/>
+</p>
