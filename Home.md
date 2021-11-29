@@ -93,7 +93,7 @@ When the viewer is ready, now open the index.html file. There are several things
 <table style="padding:10px">
   <tr>
     <td><img src="https://lib.cdn.dasiot.site/forge/assets/images/png/img_dasloop_pin_online.png"  alt="1" width = 420px height = 300px ></td>
-    <td><p>Object Info.<br/> Represent tools that can provide information by clicking on 3D objects in the scene.
+    <td><p><strong>Object Info.</strong><br/> Represent tools that can provide information by clicking on 3D objects in the scene.
 The information includes:<br/>
 Worker ID,
 Latitude and Longitude
