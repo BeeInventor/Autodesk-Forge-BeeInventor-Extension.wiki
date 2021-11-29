@@ -72,7 +72,32 @@ When the viewer is ready, now open the index.html file. There are several things
 ```sh
 <script src="https://cdn.socket.io/4.3.2/socket.io.min.js" integrity="sha384-KAZ4DtjNhLChOB/hxXuKqhMLYvx3b5MlT55xPEiNmREKRzeEm+RVPlTnAn0ajQNs" crossorigin="anonymous"></script>
 ```
-Below shows the expected structure :
+- Below shows the expected structure :
+<pre>
+    | 
+    |-> websocket
+    |-> assets/fonts/Monaco_Regular.js
+    |-> extension/main.css
+    |-> extension/beeinventor-extension.js
+</pre>
 
+- After the extension module is imported, go to the public/js/ForgeViewer.js folder and **register the extension** by:
+```sh
+   viewer = new Autodesk.Viewing.GuiViewer3D(
+     document.getElementById("forgeViewer"),
+     { extensions: ["BeeInventor"] }
+   );
+```
 
+# Guidance for Tools
+<table style="padding:10px">
+  <tr>
+    <td><img src="https://placeimg.com/640/480/nature"  alt="1" width = 400px height = 300px ></td>
+    <td><p>Object Info.<br/> Represent tools that can provide information by clicking on 3D objects in the scene.
+The information includes:<br/>
+Worker ID,
+Latitude and Longitude
+</p></td>
+  </tr>
+</table>
 
