@@ -4,7 +4,7 @@
 
 ### 1. Credential for Autodesk Forge API
 To use this extension, you will need Autodesk Developer credentials and API’s. Visit [Autodesk Forge Portal](https://forge.autodesk.com/), sign up and create an app.<br/>
-Then, use `http://localhost:3000/api/forge/callback/oauth` as the Callback URL, although it is not used on a 2-legged flow. When making an app on forge, check the API’s you want to use. For this minimal viewer, please check the `Model Derivative API` and `Data Management API`. Finally take a note of the ***Client ID*** and ***Client Secret.***
+Then, use `http://localhost:3000/api/forge/callback/oauth` as the Callback URL, although it is not used on a 2-legged flow. When making an app on forge, check the API’s you want to use. For this minimal viewer, please check the `Model Derivative API` and `Data Management API`. Finally take a note of the **Client ID** and **Client Secret.**
 <p align="center">
 <img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image5.png" alt="1" width=550px/>
 </p>
