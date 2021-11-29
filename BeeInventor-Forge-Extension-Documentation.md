@@ -119,8 +119,7 @@ Make sure the up direction on the building is on the z-axis.
             </td>
         </tr>
        <tr>
-            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image13.png" alt="1"
-                    width=420px height=320px></td>
+            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image13.png" alt="1" height=250px></td>
             <td>
                 <strong>Info Card.</strong>
                 <br />
@@ -128,8 +127,7 @@ Make sure the up direction on the building is on the z-axis.
             </td>
         </tr>
        <tr>
-            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image10.png" alt="1"
-                    width=420px height=320px></td>
+            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image10.png" alt="1" height=250px></td>
             <td>
                 <strong>Transform Control.</strong>
                 <br />
@@ -137,8 +135,7 @@ Make sure the up direction on the building is on the z-axis.
             </td>
         </tr>
        <tr>
-            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image1.png" alt="1"
-                    width=420px height=320px></td>
+            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image1.png" alt="1" height=250px></td>
             <td>
                 <strong>Dark Mode.</strong>
                 <br />
@@ -146,8 +143,7 @@ Make sure the up direction on the building is on the z-axis.
             </td>
         </tr>
        <tr>
-            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image4.png" alt="1"
-                    width=420px height=320px></td>
+            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image4.png" alt="1" height=250px></td>
             <td>
                 <strong>Rotate Camera.</strong>
                 <br />
@@ -155,8 +151,7 @@ Make sure the up direction on the building is on the z-axis.
             </td>
         </tr>
        <tr>
-            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image11.png" alt="1"
-                    width=420px height=320px></td>
+            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image11.png" alt="1" height=250px></td>
             <td>
                 <strong>Building Setup.</strong>
                 <br />
@@ -164,8 +159,7 @@ Make sure the up direction on the building is on the z-axis.
             </td>
         </tr>
        <tr>
-            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image7.png" alt="1"
-                    width=420px height=320px></td>
+            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image7.png" alt="1" height=250px></td>
             <td>
                 <strong>Restricted Area Setup.</strong>
                 <br />
