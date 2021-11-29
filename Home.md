@@ -51,6 +51,28 @@ Right click on the bucket that you created and select the model you want to view
 - Translation Model <br/>
 The Model Derivative API lets you translate a model into several types of output file formats simultaneously. Do a translation of the model to SVF format so that the model can be viewed in the browser.
 
+### 5. Load The Extension
+When the viewer is ready, now open the index.html file. There are several things that need to be setup.
+- Load Custom Font for 3D Text
+```sh 
+<script src="https://lib.cdn.dasiot.site/forge/assets/font3d/Monaco_Regular.js"></script>
+``` 
+
+- Load CSS
+```sh 
+<script src="https://lib.cdn.dasiot.site/forge/v0.1.5/extension.min.js"></script>
+```
+
+- Load BeeInventor Extension
+```sh 
+<script src="https://lib.cdn.dasiot.site/forge/v0.1.5/extension.min.js"></script>
+``` 
+
+- Load Websocket CDN
+```sh
+<script src="https://cdn.socket.io/4.3.2/socket.io.min.js" integrity="sha384-KAZ4DtjNhLChOB/hxXuKqhMLYvx3b5MlT55xPEiNmREKRzeEm+RVPlTnAn0ajQNs" crossorigin="anonymous"></script>
+```
+Below shows the expected structure :
 
 
 
