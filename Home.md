@@ -1,1 +1,56 @@
-Welcome to the Autodesk-Forge-BeeInventor-Extension wiki!
+
+### 1. Credential for Autodesk Forge API
+To use this extension, you will need Autodesk Developer credentials and API’s. Visit [Autodesk Forge Portal](https://forge.autodesk.com/), sign up and create an app.<br/>
+Then, use `http://localhost:3000/api/forge/callback/oauth` as the Callback URL, although it is not used on a 2-legged flow. When making an app on forge, check the API’s you want to use. For this minimal viewer, please check the `Model Derivative API` and `Data Management API`. Finally take a note of the Client ID and Client Secret.
+
+### 2. Setup Viewer
+This step is to create a viewer in your application. Visit [BeeInventor repository](https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension) to create a minimal viewer or follow how to build a viewer from [Autodesk Forge Official.](https://learnforge.autodesk.io/#/tutorials/viewmodels)
+One thing that needs to be considered in the setup viewer is the option when loading the model. Go to public/js/ForgeViewer.js. Use the following settings to keep the scale of the scene in meters.
+```sh
+ const beeOption = {
+   applyScaling: { to: "meters" },
+   globalOffset: { x: 0, y: 0, z: 0 },
+   keepCurrentModels: true,
+ };
+ viewer.loadDocumentNode(doc, viewables, beeOption).then((i) => {
+ });
+```
+
+### 3. Run the viewer and create environment.
+Create `.env` file with the following variables :
+```sh 
+ PORT=3000
+ FORGE_CLIENT_ID="Your Forge Client Id"
+ FORGE_CLIENT_SECRET="Your Forge Client Secret"
+ FORGE_CALLBACK_URL=http://localhost:3000/api/forge/callback/oauth
+``` 
+
+To run the program locally, use the following command:
+Install dependencies with:
+```sh
+ npm install
+``` 
+Run locally :
+```sh 
+ npm start
+``` 
+
+### 4. Upload 3D BIM Model
+Please upload the model that you will use with this extension. Here there are several APIs used, namely the Data Management API and the Model Derivative API.<br/>
+How to upload models:
+- Create a bucket <br/>
+Buckets are spaces that are created by applications and are used to store objects for later retrieval. A bucket is owned by the application that creates it. <br/>
+// img
+
+
+- When naming a bucket, make sure to give it a unique name that doesn't contain capital letters
+
+- Upload the model <br/>
+Right click on the bucket that you created and select the model you want to view in Forge. You could upload various kind of 3D model format in bucket.
+
+- Translation Model <br/>
+The Model Derivative API lets you translate a model into several types of output file formats simultaneously. Do a translation of the model to SVF format so that the model can be viewed in the browser.
+
+
+
+
