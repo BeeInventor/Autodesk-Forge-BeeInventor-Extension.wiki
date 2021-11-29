@@ -1,4 +1,3 @@
-<h1 align="center">BeeInventor Extension</h1>
 <p align="center">
 <img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image2.png" alt="1" width=500px/>
 </p>
