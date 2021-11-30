@@ -98,7 +98,7 @@ When the viewer is ready, now open the index.html file. There are several things
 ```
 
 ## Notes : 
-Make sure the up direction on the building is on the z-axis.
+Make sure the up direction on the building is on the **Z-axis**.
 <p align="center">
 <img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image14.png" alt="1" height=300px/>
 </p>
