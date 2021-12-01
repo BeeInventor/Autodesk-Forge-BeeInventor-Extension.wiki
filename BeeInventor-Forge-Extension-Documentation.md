@@ -32,6 +32,7 @@ Create `.env` file with the following variables :
 ``` 
 
 To run the program locally, use the following command:
+
 Install dependencies with:
 ```sh
  npm install
