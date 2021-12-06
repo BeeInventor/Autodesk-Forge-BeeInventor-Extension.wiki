@@ -15,7 +15,7 @@ Unit 220, Core Building 2 (1W), Science Park, Shatin, Hong Kong
 Taipei Office
 No.1, Yumen St., Zhongshan Dist., Taipei City
 
-Email: mail@publishers.org.uk
+Email: hello@beeinventor.com
 
 ## 3. INFORMATION WE MAY COLLECT ABOUT YOU
 
