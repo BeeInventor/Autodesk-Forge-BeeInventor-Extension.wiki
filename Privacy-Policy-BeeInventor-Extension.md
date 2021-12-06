@@ -21,7 +21,7 @@ Email: hello@beeinventor.com
 
 ### 3.1 Information that you provide to us
 
-### 3.1.1 We will collect any information that you provide to us when you:
+3.1.1 We will collect any information that you provide to us when you:
 
 (a) are making an enquiry over the phone or our website;
 
