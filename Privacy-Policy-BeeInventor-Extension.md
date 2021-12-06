@@ -43,9 +43,9 @@ Email: hello@beeinventor.com
 
 (j) assist with research
 
-### 3.1.2 The information you provide to us might include your name, address, email address, phone number, and if you’re creating an account you may also provide a password. If you are joining as a member, registering for an event, requesting a listing in our Associate Member directory or ordering books you may also provide your payment details. If you are submitting a job application you may also provide additional information about your academic and work history, references and any other such similar information as may be supplied.
+3.1.2 The information you provide to us might include your name, address, email address, phone number, and if you’re creating an account you may also provide a password. If you are joining as a member, registering for an event, requesting a listing in our Associate Member directory or ordering books you may also provide your payment details. If you are submitting a job application you may also provide additional information about your academic and work history, references and any other such similar information as may be supplied.
 
-### 3.1.3 From time to time we might ask if you would be willing to participate in our surveys; if you agree, we will also collect any information that you provide as part of that survey.
+3.1.3 From time to time we might ask if you would be willing to participate in our surveys; if you agree, we will also collect any information that you provide as part of that survey.
 
 ## 3.2 Information we collect about you
 
@@ -63,7 +63,7 @@ Email: hello@beeinventor.com
 
 (b) if you are a job applicant we may contact your referees to provide information about you;
 
-### 3.3.2 We might also receive information about you from third parties if you have indicated to such third party that you would like to hear from us.
+3.3.2 We might also receive information about you from third parties if you have indicated to such third party that you would like to hear from us.
 
 ## 4. HOW WE USE INFORMATION ABOUT YOU AND RECIPIENTS OF YOUR INFORMATION
 
