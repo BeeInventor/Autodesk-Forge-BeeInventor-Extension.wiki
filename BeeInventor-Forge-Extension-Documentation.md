@@ -77,14 +77,9 @@ When the viewer is ready, now open the index.html file. There are several things
 <script src="https://lib.cdn.dasiot.site/forge/v0.1.5/extension.min.js"></script>
 ``` 
 
-- Load Websocket CDN
-```sh
-<script src="https://cdn.socket.io/4.3.2/socket.io.min.js" integrity="sha384-KAZ4DtjNhLChOB/hxXuKqhMLYvx3b5MlT55xPEiNmREKRzeEm+RVPlTnAn0ajQNs" crossorigin="anonymous"></script>
-```
 - Below shows the expected structure :
 <pre>
     | 
-    |-> websocket
     |-> assets/fonts/Monaco_Regular.js
     |-> extension/main.css
     |-> extension/beeinventor-extension.js
