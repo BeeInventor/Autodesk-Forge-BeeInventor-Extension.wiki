@@ -94,7 +94,7 @@ When the viewer is ready, now open the index.html file. There are several things
 ```
 
 ## Notes : 
-In your 3D Software Design eg. Revit, SketchUp, Blender, etc. Please make sure the **Up** direction od the building is on the **Z-axis**.
+In your 3D Software Design eg. Revit, SketchUp, Blender, etc. Please make sure the **Up** direction of the building is on the **Z-axis**.
 <p align="center">
 <img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image14.png" alt="1" height=300px/>
 </p>
