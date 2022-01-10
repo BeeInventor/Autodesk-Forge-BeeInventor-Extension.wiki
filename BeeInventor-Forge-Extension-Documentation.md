@@ -102,7 +102,7 @@ Make sure the up direction on the building is on the **Z-axis**.
 # Guidance for Tools
 <table style="padding:10px">
         <tr>
-            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image6.png" alt="1" height=250px></td>
+            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image1.png" alt="1" height=250px></td>
             <td>
                 <strong>Object Info.</strong>
                 <br />
@@ -130,7 +130,7 @@ Make sure the up direction on the building is on the **Z-axis**.
             </td>
         </tr>
        <tr>
-            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image1.png" alt="1" height=250px></td>
+            <td><img src="https://github.com/BeeInventor/Autodesk-Forge-BeeInventor-Extension/blob/main/public/assets/images/image6.png" alt="1" height=250px></td>
             <td>
                 <strong>Dark Mode.</strong>
                 <br />
